@@ -479,6 +479,7 @@ powered by ada. | Supporting better health outcomes and clinical excellence with
 | [Riffusion](http://www.riffusion.com) | Riffusion. | Stable diffusion for real-time music generation. | :white_check_mark: |
 | [Soundraw](http://soundraw.io) | Stop Searching for the Song You Need. Create It. | Royalty-free music, AI-generated for you. | :white_check_mark: |
 | [Descript](https://www.descript.com/) | Descript | All-in-one video editing, as easy as a doc. | Descript is the only tool you need to write, record, transcribe, edit, collaborate, and share your videos and podcasts. | :white_check_mark: |
+| [Personalized Song Gift](https://personalized-song-gift.com/) | Personalized Song Gift — Custom Song With Their Name in the Chorus. | A personalized song gift with their name in the chorus, written from your story. Hear two versions free in minutes, then keep the one that sounds like them. | :white_check_mark: |
 
 
 ### Organization & Automation
