@@ -325,7 +325,7 @@ muse is a fast, state-of-the-art text-to-image generation and editing model.
 | [EddyAI](http://eddyai.com) | Sell and Support Your Customers Automatically 24/7. | Increase Sales and Reduce Support Costs. | :white_check_mark: |
 | [ResolveAI](http://resolveai.co) | Resolveai. | Our AI chatbots are designed to understand customer issues and provide tailored, accurate responses in real time. | :grey_question: |
 | [Twig](https://www.twig.so/) | Built by CX Professionals | Twig is an AI assistant that resolves customer issues instantly, supporting both users and support agents 24/7. | :grey_question: |
-
+| [AIsh.li](https://aish.li) | AI Agents and Embeddable Chat Widgets | Build and embed custom AI customer support chat widgets and JSON Schema conversational forms with two HTML tags and zero model training. | :white_check_mark: |
 
 ### Education & Learning
 | Name | Title | Description | Offer Free Version |
