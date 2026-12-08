@@ -300,6 +300,7 @@ muse is a fast, state-of-the-art text-to-image generation and editing model.
 | [Jounce](https://www.jounce.ai/) | Jounce | Free AI-powered copywriting and artwork for marketers | :white_check_mark: |
 | [BacklinkGPT.com](https://www.backlinkgpt.com/) |AI-Powered Link Building Platform | BacklinkGPT.com is an AI-powered link-building platform that helps you generate personalized outreach messages for faster link building. | :x: |
 | [Tugan.ai](https://tugan.ai) | Say Goodbye To Your Copywriter And Ghostwriter | Generate Emails, Newsletters, Threads, Tweets, and Linkedin Posts That People Love To Read | :white_check_mark: |
+| [Sitewalk - Technical SEO Audit & Monitoring in ChatGPT](https://sitewalkseo.com/) | Technical SEO Audits and Monitoring Inside ChatGPT. | Audits your site with 200+ technical SEO checks, ranks what to fix first, checks again after your fixes and emails you when a new serious problem appears. | :white_check_mark: |
 
 
 ### Creators Toolkit
