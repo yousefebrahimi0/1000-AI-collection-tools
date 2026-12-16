@@ -524,6 +524,7 @@ powered by ada. | Supporting better health outcomes and clinical excellence with
 | [jpghd](http://jpghd.com) | JPGHD - Lossless Restoration of Old Photos With AI. | Using 2022 cutting-edge AI models for lossless restoration of old photos (supports old, scratched photo restoration, colorization, and Magic Photo). | :grey_question: |
 | [paintbytext](https://paintbytext.chat) | Paint by Text. | paintbytext - Edit your photos using written instructions, with the help of an AI. | :white_check_mark: |
 | [InstructPix2Pix](https://www.timothybrooks.com/instruct-pix2pix) | We propose a method for editing images from human instructions: given an input image and a written instruction that tells the model what to do, our model follows these instructions to edit the image. To obtain training data for this problem, we combine the knowledge of two large pre-trained models to generate a large dataset of image editing examples. | . | :white_check_mark: |
+| [Images Upscale](https://www.images-upscale.com/en/image-upscaler) | Browser 2x/4x AI Image Upscaler and 300 DPI Print Tool | Enlarge photos and 32-bit transparent PNG cutouts 2x/4x in the browser with batch ZIP export and a free local lossless 300/600 DPI converter. | :white_check_mark: |
 
 
 ### Plugins & Extensions
