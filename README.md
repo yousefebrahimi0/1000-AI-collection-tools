@@ -762,6 +762,7 @@ TTSMaker is an online text-to-speech tool that can convert text to audio, and yo
 | [Wordtune](http://www.wordtune.com) | Wordtune - Your Personal Writing Assistant & Editor. | . | :grey_question: |
 | [Writefull Academizer](http://x.writefull.com) | Writefull X: AI Applied to Academic Writing. | . | :grey_question: |
 | [Writery AI](https://aiwritery.com) | Writery AI: SEO-friendly AI Writing Generators & AI Writer. | Generate blog outline/blog headline/blog introduction/blog ideas, expand an article outline, revise language, rephrase or summarize text, generate abstracts, enhance sentence structure, and perform other functions. | :white_check_mark: |
+| [Alfred Scholar](https://www.alfredscholar.com) | Research Workspace for Academic Reading & Writing | Read papers with source-grounded AI chat, run multi-step literature reviews, and write LaTeX manuscripts with every reference checked against Crossref and arXiv. | :white_check_mark: |
 
 
 ### Other
