@@ -314,6 +314,7 @@ muse is a fast, state-of-the-art text-to-image generation and editing model.
 | [Media.io](https://www.media.io/?ref=beth0) | Online Video, Audio, Image Creativity Platform Powered by AI. | Simplicity. Diversity. Flexibility. | :white_check_mark: |
 | [Portraitlabs.ai](https://portraitlabs.ai) | Take photos of yourself using AI | Upload a few selfies and generate infinites photos of yourself with AI | :white_check_mark: |
 | [Runway](http://runwayml.com) | Runway - Next-Generation Creation Suite - Everything You Need to Make Content, Fast. | Discover advanced video editing capabilities to take your creations to the next level. | :white_check_mark: |
+| [SpokesX](https://www.spokesx.com/) | AI Spokesperson Video And Marketing Workspace | Create AI spokesperson and prompt-based marketing videos with reusable brand profiles, upfront credit quotes, human review before publishing, and 12 free zero-upload browser video tools | :x: |
 
 **[⬆ back to index](#index)**
 
