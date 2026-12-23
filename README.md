@@ -491,6 +491,7 @@ powered by ada. | Supporting better health outcomes and clinical excellence with
 | [bardeen](https://www.bardeen.ai/ai) | AI Meets Automations. | Coming in 2023 – Bardeen is introducing breakthrough AI to automate manual workflows, save you time, and empower your creativity. | :grey_question: |
 | [mem](https://get.mem.ai/) | The Self-Organizing Workspace. | Mem is the world's first AI-powered workspace that's personalized to you. Amplify your creativity, automate the mundane, and stay organized automatically. | :white_check_mark: |
 | [Evidently AI](https://www.evidentlyai.com) | We build tools to evaluate, test and monitor machine learning models, so you don't have to.| :white_check_mark: |
+| [WAR ROOM](https://getwarroom.vercel.app/) | An AI VP and Nine AI Departments for One CEO. | Multi-agent operating system where an AI VP turns a CEO's orders into tasks for nine AI departments, including engineering, marketing, sales and finance. Work is recorded in a shared Work Log and high-risk actions wait in a CEO approval queue. Paid plans from $199/mo. | :x: |
 
 
 ### Photo & Image Editing
