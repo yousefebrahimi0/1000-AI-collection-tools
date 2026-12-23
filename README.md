@@ -533,6 +533,7 @@ powered by ada. | Supporting better health outcomes and clinical excellence with
 | [Autoname](http://www.autoname.org) | Rename All Your Layers in One Click. Thanks to Ai. Open Source. | Rename Figma frames in one click, that's pretty much it. | :grey_question: |
 | [Merlin](http://merlin.foyer.work) | Merlin. | Free Open AI&apos;s ChatGPT powered extension to use anywhere!. | :white_check_mark: |
 | [SplashAI](http://www.splashai.art) | Splashai Is a Figma Plugin, Search Engine and AI Image Generator. | . | :grey_question: |
+| [BlueBlox AI Sidebar](https://blueblox.global) | BlueBlox: Free No-Login Gemini 4 Helium and DeepSeek V4.1 Flash AI Sidebar | Free unlimited no-login Chrome, Edge, and Firefox AI sidebar (1.18 MB, 5 required + 1 optional MV3 permissions) running Gemini 4 Helium and DeepSeek V4.1 Flash side by side via Alt+S. Summarize tabs, YouTube [MM:SS] videos, and 5 MB PDF/Word/Excel files, or translate 58 languages in place. | :white_check_mark: |
 
 
 ### Reviews & Recommendations
