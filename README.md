@@ -734,6 +734,7 @@ TTSMaker is an online text-to-speech tool that can convert text to audio, and yo
 | [Gen-1](https://research.runwayml.com/gen1) | Gen-1: The Next Step, Forward for Generative AI | Use words and images to generate new videos out of existing ones. | :grey_question: |
 | [TopView.ai](https://topview.ai) | Topview is an AI video editor that turns your links into viral videos in one click. Best AI Video Editor for creating, editing, and enhancing videos.| :white_check_mark: |
 | [Shuffll](https://shuffll.com/) | Shuffll | Taking you from zero to fully produced videos | :x: |
+| [Movoire](https://movoire.com/) | Turn real hand-drawn pictures into AI animated films & AR scenes. | Turns photos of real drawings into animated videos with sound in 37 styles, AR paper playback, one-tap effects, and picture books read in your own voice. | :white_check_mark: |
 
 
 ### Writing Assistant
