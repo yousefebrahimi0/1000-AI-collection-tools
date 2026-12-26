@@ -720,6 +720,7 @@ TTSMaker is an online text-to-speech tool that can convert text to audio, and yo
 | [D-ID's Creative Reality Studio](https://www.d-id.com/) | Future-Facing Generative AI. | Produce customized videos featuring talking avatars at a touch of a button, giving businesses and creators superpowers. | :white_check_mark: |
 | [Deepfakesweb](http://deepfakesweb.com) | Make Your Own Deepfakes. | Our easy-to-use deepfake app uses AI and Deep Learning to generate amazing face swap videos. Make your own deepfake video today. | :grey_question: |
 | [Elai](http://elai.io) | Create AI Videos From Just Text. | Build customized AI videos with a presenter in minutes without using a camera, studio and a greenscreen. | :white_check_mark: |
+| [Everpop](https://everpop.app) | Turn Long Videos Into Captioned Shorts. | Flat per-video AI video clipping for podcasts and creators with Premiere/Resolve/FCP exports, YouTube Analytics receipts, and free Shorts verification tools. | :white_check_mark: |
 | [FilmForge](http://filmforge.uwu.ai) | Filmforge AI. | Instantly generate engaging videos. Captions, voiceover, transcript, and graphics included. | :grey_question: |
 | [Fliki](http://fliki.ai?via=beth0) | Turn Text Into Videos With AI Voices. | Create videos from scripts or blog posts using realistic voices in 2 minutes!. | :white_check_mark: |
 | [Gling](http://www.gling.ai) | Creator, Get Your Time Back. | Our AI will cut silences and bad takes for you so you can focus on your YouTube videos. | :grey_question: |
